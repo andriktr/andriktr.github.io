@@ -8,14 +8,14 @@ describe('home + pagination', () => {
     const html = readFileSync('dist/index.html', 'utf8');
     expect(html).toContain('whoami');
     expect(count(html)).toBe(5);
-    expect(html).toContain('href="/Kubedelos-Cluster-Image-Scanning/"');
+    expect(html).toContain('href="/Herdr-App-Agent-Workspace/"');
   });
   it('emits /page2/ … /page8/ and no /page9/ or /page1/', () => {
     for (let n = 2; n <= 8; n++) expect(existsSync(`dist/page${n}/index.html`), `page${n}`).toBe(true);
     expect(existsSync('dist/page9/index.html')).toBe(false);
     expect(existsSync('dist/page1/index.html')).toBe(false);
   });
-  it('last page holds the remainder (36 = 7*5 + 1)', () => {
-    expect(count(readFileSync('dist/page8/index.html', 'utf8'))).toBe(1);
+  it('last page holds the remainder (37 = 7*5 + 2)', () => {
+    expect(count(readFileSync('dist/page8/index.html', 'utf8'))).toBe(2);
   });
 });

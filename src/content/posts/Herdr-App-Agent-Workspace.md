@@ -10,7 +10,7 @@ tags:
   - Azure DevOps
   - DevOps
   - Automation
-draft: true
+draft: false
 ---
 
 In the [last post](/Herdr-Agent-Crew) I used herdr in the terminal to let one coding agent drive a few others. Since then I've moved to **herdr-app**, the herdr desktop app, and spent three days and a lot of agent time making it my main work environment. The config folder went from the shipped defaults to about 70 commits and more than a dozen mods of my own.
