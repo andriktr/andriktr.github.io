@@ -25,6 +25,10 @@ It's not one big feature but a set of pieces that work together:
 - **A janitor** that cleans up the branches, worktrees and clones agents leave behind.
 - Smaller things: a file tree with viewers, a project launcher, git and plan-limit chips in the status bar.
 
+![The whole herdr-app window: spaces and agents in the sidebar with the Andrejka block below them, the tab bar with Files, Changes, Board, Standup and Transcript buttons, the board with demo cards in the main area, and the status bar at the bottom. Company repos in the sidebar are blurred](/assets/images/post36/herdr-app-window.png)
+
+This is what it looks like today: spaces and agents in the sidebar with Andrejka below them, the board in front, and my own buttons and chips in the tab bar and status bar. I blurred a few work repos in the sidebar.
+
 This post walks through how herdr-app mods work, what I built, and the mistakes I made along the way.
 
 ## herdr-app in two minutes
