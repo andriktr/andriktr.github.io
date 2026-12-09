@@ -72,3 +72,4 @@ Images go in `public/assets/images/postNN/` and are referenced as `/assets/image
 
 - `npm run migrate` converted the old Jekyll posts into `src/content/posts/`. It was a one-off and has already been run. The Jekyll sources it reads (`_posts`, `_drafts`) have been removed, so the script is kept for reference only.
 - Design spec and implementation plan are in `docs/`.
+- After pulling a merged Dependabot update, run `npm ci` so `node_modules` matches `package-lock.json`.
